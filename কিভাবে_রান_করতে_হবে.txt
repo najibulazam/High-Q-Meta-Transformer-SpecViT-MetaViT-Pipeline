@@ -1,0 +1,12 @@
+Terminal --> powershell কিনা চেক করতে হবে
+
+Virtual Environment অ্যাক্টীভেট আছে কিনা দেখতে হবে --> (venv) দেখাচ্ছে কিনা
+না দেখা গেলে --> .venv\Scripts\Activate.ps1
+
+যদি Virtual Environment অন না হয়, এরর দেয় তাহলে Execution Policy পরিবর্তন করতে হবে
+--> Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy Bypass
+then --> .venv\Scripts\Activate.ps1
+
+comfig.yaml file check করে নিতে হবে 
+
+সুইপ রান করতে হবে --> python run_sweep.py 

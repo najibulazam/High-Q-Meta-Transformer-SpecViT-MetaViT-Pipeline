@@ -1,0 +1,30 @@
+# config.yaml
+project_name: "high_q_meta_transformer"
+
+simulation:
+  wavelength_start_nm: 5500     # Paper: 5.5–7.0 µm
+  wavelength_end_nm: 7000
+  wavelength_points: 1000       # Paper: 1000 (same)
+  mesh_accuracy: 2              # Paper: 2 (testing এ 1 রাখুন, final run এ 2 করবেন)
+
+dataset:
+  output_csv: "dataset/qBIC_spectral_data.csv"
+  num_samples: 12600            # Paper: 12600 (same)
+  test_size: 0.20               # Paper: 0.20 (same)
+  batch_size: 64                 # Paper: 64 (testing এ 4, training এ 64 করবেন)
+
+specvit:
+  embed_dim: 64                 # Paper: 64 (same)
+  num_heads: 8                  # Paper: 8 (same)
+  depth: 6                      # Paper: 6 (same)
+  dim_feedforward: 128          # Paper: 128 (same)
+  epochs: 1000                    # Paper: 1000 (testing এ 20, final এ 1000)
+  learning_rate: 0.001          # Paper: 0.001 (same)
+
+metavit:
+  embed_dim: 128                # Paper: 128 (same)
+  num_heads: 8                  # Paper: 8 (testing এ 4, final এ 8 করবেন)
+  depth: 6                      # Paper: 6 (same)
+  dim_feedforward: 128          # Paper: 128 (same)
+  epochs: 1000                    # Paper: 1000 (testing এ 20, final এ 1000)
+  learning_rate: 0.001          # Paper: 0.001 (same)
